@@ -1,0 +1,8 @@
+{
+  "name": "nova-messenger",
+  "version": "1.0.0",
+  "dependencies": [
+    "webview2",
+    "wil"
+  ]
+}
